@@ -1,0 +1,28 @@
+# EastWest Help
+
+EastWest Help builds AI agents that work alongside office staff. An agent supplements the team — an extra team member, not a replacement — by taking on repetitive computer work such as intake, records, follow-ups, billing support, and reports, so staff can focus on clients and patients.
+
+## Services
+
+- **AI agents for small offices.** An agent can be set up to help with front desk work, records and data upkeep (including records export and EHR-to-EHR transfer), inbox and fax intake, billing support, back office paperwork, and reports or website upkeep. Work starts with one task, a proof of concept, and a person in the loop for approvals. See https://eastwesthelp.com/agents
+- **AI agents for small clinics.** Agents that supplement clinic staff on repetitive office computer work, including records export, EHR-to-EHR transfer, incoming fax filing, email notifications, and recurring uploads. Clinical Records Export is in progress and is not presented as finished. See https://eastwesthelp.com/medical
+- **Property management.** Tenant requests, tenant applications, and landlord document support. Document preparation only, not legal advice. See https://eastwesthelp.com/property
+- **Government Bid Desk.** Matched bid lists, bid vetting, and proposal help for small IT, managed services, and facilities firms. See https://eastwesthelp.com/biddesk
+
+Accounting, data integration, and analytics services are also offered from the homepage at https://eastwesthelp.com/
+
+## Who it is for
+
+Small dental and medical offices and property management firms first, and also small law, accounting, and insurance offices. The Bid Desk is for small IT, managed services, and facilities firms.
+
+## Service area
+
+Clinic work and the Government Bid Desk are offered in Los Angeles, Ventura, and Kern counties, California, as stated on those pages.
+
+## Key pages
+
+- Home: https://eastwesthelp.com/
+- AI agents for small offices: https://eastwesthelp.com/agents
+- AI agents for small clinics: https://eastwesthelp.com/medical
+- Property services: https://eastwesthelp.com/property
+- Government Bid Desk: https://eastwesthelp.com/biddesk

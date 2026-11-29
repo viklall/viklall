@@ -3,11 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Workflow Automation for Small Clinics | EastWest Help</title>
-    <meta name="description" content="EastWest Help automates repetitive office work for small doctor clinics in Los Angeles, Ventura, and Kern counties — and for other small businesses. That includes EHR record transfers, incoming fax filing, email notifications, and other tasks you now do by hand.">
+    <title>AI Agents for Small Clinics | EastWest Help</title>
+    <meta name="description" content="AI agents that supplement clinic staff by taking on repetitive office computer work for small doctor clinics in Los Angeles, Ventura, and Kern counties — including records export, EHR transfer, fax filing, and email notifications.">
+    <link rel="canonical" href="https://eastwesthelp.com/medical">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="EastWest Help">
+    <meta property="og:title" content="AI Agents for Small Clinics | EastWest Help">
+    <meta property="og:description" content="AI agents that supplement clinic staff by taking on repetitive office computer work for small doctor clinics in Los Angeles, Ventura, and Kern counties — including records export, EHR transfer, fax filing, and email notifications.">
+    <meta property="og:url" content="https://eastwesthelp.com/medical">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>tailwind.config = { darkMode: 'class' };</script>
     <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": "https://eastwesthelp.com/medical#service",
+      "name": "AI agents for small clinics",
+      "url": "https://eastwesthelp.com/medical",
+      "provider": {
+        "@type": ["Organization", "ProfessionalService"],
+        "@id": "https://eastwesthelp.com/#organization",
+        "name": "EastWest Help",
+        "url": "https://eastwesthelp.com/"
+      },
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Los Angeles County" },
+        { "@type": "AdministrativeArea", "name": "Ventura County" },
+        { "@type": "AdministrativeArea", "name": "Kern County" }
+      ],
+      "description": "AI agents that supplement clinic staff on repetitive office computer work, including records export, EHR-to-EHR transfer, fax filing, email notifications, and recurring uploads."
+    }
+    </script>
     <style>
       html { scroll-behavior: smooth; }
       .anchor { scroll-margin-top: 2rem; }
@@ -28,6 +55,7 @@
       .dark input::placeholder, .dark textarea::placeholder { color: #94a3b8 !important; }
       .dark #mobile-menu a.block:hover { background: #0f172a !important; }
       .dark .btn-secondary { background: transparent !important; color: #e2e8f0 !important; border-color: #475569 !important; }
+      .dark .bg-blue-50 a { color: #93c5fd !important; }
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased">
@@ -40,7 +68,7 @@
                 <a href="/#accounting" class="text-slate-600 hover:text-blue-600 transition-colors">Accounting</a>
                 <a href="/#data-integration" class="text-slate-600 hover:text-blue-600 transition-colors">Data Integration</a>
                 <a href="/#analytics" class="text-slate-600 hover:text-blue-600 transition-colors">Analytics</a>
-                <a href="/medical" class="text-blue-600 transition-colors">Automation</a>
+                <a href="/agents" class="text-slate-600 hover:text-blue-600 transition-colors">AI Agents</a>
                 <a href="/biddesk" class="text-slate-600 hover:text-blue-600 transition-colors">Bid Desk</a>
                 <a href="/#contact" class="text-slate-600 hover:text-blue-600 transition-colors">Contact</a>
             </div>
@@ -61,7 +89,7 @@
                 <a href="/#accounting" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">Accounting</a>
                 <a href="/#data-integration" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">Data Integration</a>
                 <a href="/#analytics" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">Analytics</a>
-                <a href="/medical" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">Automation</a>
+                <a href="/agents" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">AI Agents</a>
                 <a href="/biddesk" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">Bid Desk</a>
                 <a href="/#contact" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-50">Contact</a>
                 <a href="#request" class="mt-2 inline-block bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition shadow-sm">Get in Touch</a>
@@ -69,19 +97,25 @@
         </div>
     </header>
 
+    <div class="bg-blue-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 py-3 text-sm text-slate-700">
+            We now offer AI agents that can take on your office's computer work. <a href="/agents" class="text-blue-700 font-semibold hover:underline">See AI Agents &rarr;</a>
+        </div>
+    </div>
+
     <main class="max-w-6xl mx-auto px-6">
 
         <!-- Hero -->
         <section class="pt-20 pb-12 max-w-3xl">
-            <p class="text-blue-600 text-xs font-bold uppercase tracking-widest mb-4">Workflow Automation</p>
-            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight mb-6">Workflow automation for small clinics</h1>
-            <p class="text-lg text-slate-600 leading-relaxed mb-8">We help small doctor clinics in Los Angeles, Ventura, and Kern counties automate the repetitive work of a small office — and we do the same kind of workflow automation for other small businesses too.</p>
-            <a href="#request" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-semibold px-6 py-3 rounded-lg transition shadow-sm">Ask about automation</a>
+            <p class="text-blue-600 text-xs font-bold uppercase tracking-widest mb-4">AI Agents</p>
+            <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight mb-6">AI agents for small clinics</h1>
+            <p class="text-lg text-slate-600 leading-relaxed mb-8">An AI agent can supplement your clinic staff by taking on the repetitive computer work of a small office. We help small doctor clinics in Los Angeles, Ventura, and Kern counties — and we can do the same kind of work for other small offices too.</p>
+            <a href="#request" class="inline-block bg-blue-700 hover:bg-blue-800 text-white font-semibold px-6 py-3 rounded-lg transition shadow-sm">Ask about an AI agent</a>
         </section>
 
         <!-- What we can automate -->
         <section class="pb-16">
-            <h2 class="text-2xl font-bold text-slate-900 mb-6">What we can automate</h2>
+            <h2 class="text-2xl font-bold text-slate-900 mb-6">What an agent can take on</h2>
             <div class="grid sm:grid-cols-2 gap-6">
                 <div class="sm:col-span-2 bg-white border border-slate-200 rounded-2xl p-7 shadow-sm">
                     <div class="flex items-start gap-4">
@@ -162,16 +196,16 @@
         <!-- Request form -->
         <section id="request" class="anchor pb-16">
             <div class="max-w-2xl bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
-                <h2 class="text-2xl font-bold text-slate-900 mb-3">Tell us what you would like automated</h2>
+                <h2 class="text-2xl font-bold text-slate-900 mb-3">Tell us what you would like an agent to take on</h2>
                 <p class="text-slate-600 mb-3">Describe the repetitive work you want help with. We will follow up to see whether we can help.</p>
                 <p class="text-sm text-slate-600 mb-6">Please do not include any patient information in this form — no names, record details, or clinical notes. If we work together, we will arrange a careful way to handle any records.</p>
                 <form id="automation-form" action="https://formsubmit.co/info@eastwesthelp.com" method="POST" class="space-y-5">
                     <input type="hidden" name="_captcha" value="true">
                     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-                    <input type="hidden" name="_subject" value="Workflow Automation — Inquiry">
+                    <input type="hidden" name="_subject" value="AI Agents for Clinics — Inquiry">
                     <input type="hidden" name="_template" value="table">
                     <input type="hidden" name="_blacklist" value="viagra, casino, crypto investment, click here, make money, free offer, winner, congratulations, loan, refinance, SEO, buy now, discount, limited time, act now, unsub">
-                    <input type="hidden" name="_autoresponse" value="Thank you for contacting EastWest Help. We received your message about workflow automation and will follow up within one business day. Please do not send patient information in email.">
+                    <input type="hidden" name="_autoresponse" value="Thank you for contacting EastWest Help. We received your message about AI agents for clinics and will follow up within one business day. Please do not send patient information in email.">
                     <input type="hidden" name="_next" value="https://eastwesthelp.com/medical?submitted=workflow">
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -226,7 +260,7 @@
           <ul class="space-y-2 text-sm text-slate-400">
             <li><a href="/" class="hover:text-[#38bdf8] transition-colors">Home</a></li>
             <li><a href="/property" class="hover:text-[#38bdf8] transition-colors">Property Services</a></li>
-            <li><a href="/medical" class="hover:text-[#38bdf8] transition-colors">Workflow Automation</a></li>
+            <li><a href="/agents" class="hover:text-[#38bdf8] transition-colors">AI Agents</a></li>
             <li><a href="/biddesk" class="hover:text-[#38bdf8] transition-colors">Government Bid Desk</a></li>
             <li><a href="/#contact" class="hover:text-[#38bdf8] transition-colors">Contact</a></li>
           </ul>
